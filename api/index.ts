@@ -8,7 +8,7 @@ import mongoose from "mongoose";
 import { z } from "zod";
 
 // MongoDB connection
-const MONGODB_URI = process.env.MONGODB_URI || "";
+const MONGODB_URI = process.env.MONGODB_URI || "mongodb+srv://Wakey: kaHwM0EHKHRBpuDj@cluster0.tk4i4vz.mongodb.net/?appName=Cluster0";
 
 interface GlobalMongoose {
   conn: typeof mongoose | null;
